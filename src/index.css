@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  *, ::before, ::after {
+    border-color: var(--color-slate-200);
+  }
+  .dark *, .dark ::before, .dark ::after {
+    border-color: var(--color-slate-700);
+  }
+}
